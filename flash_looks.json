@@ -1,5 +1,5 @@
 {
- "version": 5,
+ "version": 7,
  "looks": [
   {
    "id": "clean",
@@ -34,14 +34,14 @@
    "id": "soft_fill",
    "name": {
     "en": "Soft fill",
-    "es": "Relleno suave",
+    "es": "Luz suave",
     "zh-CN": "柔和补光",
-    "pt": "Preenchimento suave",
-    "fr": "Éclairage doux",
+    "pt": "Luz suave",
+    "fr": "Lueur douce",
     "de": "Sanftes Licht",
     "ja": "ソフトフィル",
-    "ko": "부드러운 보조광",
-    "ru": "Мягкое заполнение",
+    "ko": "부드러운 빛",
+    "ru": "Мягкий свет",
     "ar": "إضاءة ناعمة",
     "hi": "हल्का भराव"
    },
@@ -65,12 +65,12 @@
     "en": "Red flash",
     "es": "Flash rojo",
     "zh-CN": "红色闪光",
-    "pt": "Flash vermelho",
+    "pt": "Vermelho",
     "fr": "Flash rouge",
     "de": "Roter Blitz",
-    "ja": "レッドフラッシュ",
+    "ja": "赤い閃光",
     "ko": "레드 플래시",
-    "ru": "Красная вспышка",
+    "ru": "Красный",
     "ar": "فلاش أحمر",
     "hi": "लाल फ़्लैश"
    },
@@ -211,14 +211,14 @@
    "id": "day_fill",
    "name": {
     "en": "Day fill",
-    "es": "Relleno de día",
+    "es": "Luz de día",
     "zh-CN": "日光补光",
     "pt": "Luz do dia",
-    "fr": "Lumière du jour",
+    "fr": "Plein jour",
     "de": "Tageslicht",
     "ja": "デイライト",
     "ko": "주광 보조",
-    "ru": "Дневной свет",
+    "ru": "Дневной",
     "ar": "إضاءة نهارية",
     "hi": "दिन का भराव"
    },
@@ -278,13 +278,13 @@
   {
    "id": "documentary",
    "name": {
-    "en": "Documentary",
+    "en": "Reportage",
     "es": "Documental",
     "zh-CN": "纪实",
     "pt": "Documental",
     "fr": "Reportage",
     "de": "Reportage",
-    "ja": "ドキュメンタリー",
+    "ja": "記録写真",
     "ko": "다큐",
     "ru": "Репортаж",
     "ar": "وثائقي",
@@ -320,7 +320,7 @@
     "pt": "Editorial",
     "fr": "Éditorial",
     "de": "Editorial",
-    "ja": "エディトリアル",
+    "ja": "雑誌風",
     "ko": "에디토리얼",
     "ru": "Эдиториал",
     "ar": "تحريري",
@@ -424,8 +424,9 @@
   {
    "id": "canon_sd1000",
    "name": {
-    "en": "Canon SD1000"
+    "en": "Canon SD"
    },
+   "category": "cameras",
    "flash": 45,
    "ambient": -85,
    "softness": 40,
@@ -454,6 +455,7 @@
    "name": {
     "en": "Sony W80"
    },
+   "category": "cameras",
    "flash": 50,
    "ambient": -90,
    "softness": 30,
@@ -480,6 +482,7 @@
    "name": {
     "en": "Kodak C743"
    },
+   "category": "cameras",
    "flash": 45,
    "ambient": -75,
    "softness": 45,
@@ -508,6 +511,7 @@
    "name": {
     "en": "Nikon S200"
    },
+   "category": "cameras",
    "flash": 40,
    "ambient": -70,
    "softness": 55,
@@ -532,8 +536,9 @@
   {
    "id": "olympus_720sw",
    "name": {
-    "en": "Olympus 720 SW"
+    "en": "Olympus 720"
    },
+   "category": "cameras",
    "flash": 45,
    "ambient": -80,
    "softness": 40,
@@ -561,6 +566,7 @@
    "name": {
     "en": "Fujifilm Z5"
    },
+   "category": "cameras",
    "flash": 40,
    "ambient": -80,
    "softness": 55,
@@ -588,6 +594,7 @@
    "name": {
     "en": "Casio Z75"
    },
+   "category": "cameras",
    "flash": 60,
    "ambient": -95,
    "softness": 15,
@@ -615,6 +622,7 @@
    "name": {
     "en": "Lumix FX33"
    },
+   "category": "cameras",
    "flash": 40,
    "ambient": -65,
    "softness": 65,
